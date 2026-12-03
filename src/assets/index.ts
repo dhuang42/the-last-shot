@@ -43,6 +43,15 @@ export const manifest: AssetsManifest = {
                 },
             ],
         },
+        // {
+        //     name: startLabel.id,
+        //     assets: [
+        //         {
+        //             alias: "img-00-start",
+        //             src: "/images/img-00-start.png",
+        //         },
+        //     ],
+        // },
         // characters
         {
             name: "fm01",

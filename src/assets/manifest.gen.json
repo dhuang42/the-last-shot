@@ -5,12 +5,168 @@
       "assets": [
         {
           "alias": [
+            "images_img-00-start",
+            "img-00-start"
+          ],
+          "src": [
+            "images/img-00-start-uMHvsQ.webp",
+            "images/img-00-start-lTC9Yw.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_img-01-trunk",
+            "img-01-trunk"
+          ],
+          "src": [
+            "images/img-01-trunk-yo_exA.png",
+            "images/img-01-trunk-lv9kgw.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_img-02-polaroid",
+            "img-02-polaroid"
+          ],
+          "src": [
+            "images/img-02-polaroid-Q8kfCQ.png",
+            "images/img-02-polaroid-9p4Kdw.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_img-03-polaroid-closeup",
+            "img-03-polaroid-closeup"
+          ],
+          "src": [
+            "images/img-03-polaroid-closeup-XzJC8Q.png",
+            "images/img-03-polaroid-closeup-QVo0-A.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_img-08-diner",
+            "img-08-diner"
+          ],
+          "src": [
+            "images/img-08-diner-o7-4Dg.png",
+            "images/img-08-diner-0UYtdQ.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_img-11-diner-photo",
+            "img-11-diner-photo"
+          ],
+          "src": [
+            "images/img-11-diner-photo-sR8yAw.webp",
+            "images/img-11-diner-photo-2PsfbA.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_img-14-motel-n1",
+            "img-14-motel-n1"
+          ],
+          "src": [
+            "images/img-14-motel-n1-xLtFug.png",
+            "images/img-14-motel-n1-TNkkMg.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
             "images_main-menu",
             "main-menu"
           ],
           "src": [
-            "images/main-menu-QVRZMw.webp",
-            "images/main-menu-7bLsRQ.jpg"
+            "images/main-menu-rxHeSg.jpg",
+            "images/main-menu-8PWjrg.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_map",
+            "map"
+          ],
+          "src": [
+            "images/map-qaToAw.webp",
+            "images/map-Ie__OQ.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_p-11-diner",
+            "p-11-diner"
+          ],
+          "src": [
+            "images/p-11-diner-T8n9QA.png",
+            "images/p-11-diner-RDUFpA.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_polaroid",
+            "polaroid"
+          ],
+          "src": [
+            "images/polaroid-mlKhDQ.png",
+            "images/polaroid-beJ2mw.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_road",
+            "road"
+          ],
+          "src": [
+            "images/road-W5wNHw.png",
+            "images/road-u_itrw.webp"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "images_title",
+            "title"
+          ],
+          "src": [
+            "images/title-Ph2oPw.png",
+            "images/title-8PWjrg.webp"
           ],
           "data": {
             "tags": {}

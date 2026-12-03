@@ -21,7 +21,7 @@ if (!body) {
 Game.init(body, {
     id: HTML_CANVAS_LAYER_NAME,
     height: 1080,
-    width: 1920,
+    width: 1620,
     backgroundColor: "#303030",
     resizeMode: "contain",
 }).then(() => {
