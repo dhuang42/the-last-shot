@@ -29,7 +29,7 @@ export const manifest: AssetsManifest = {
             name: startLabel.id,
             assets: [
                 {
-                    alias: "bg01-hallway",
+                    alias: "img-00-start",
                     src: "https://pub-72ff059a2c6642fb9eab15df80fb3b45.r2.dev/breakdown/bg01-hallway.webp",
                 },
             ],
@@ -43,6 +43,61 @@ export const manifest: AssetsManifest = {
                 },
             ],
         },
+
+        // backgrounds
+        {
+            name: "backgrounds",
+            assets: [
+                {
+                    alias: "road",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/road.png",
+                },
+                {
+                    alias: "map",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/map.png",
+                },
+                {
+                    alias: "img-00-start",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-00-start.png",
+                },
+                {
+                    alias: "img-01-trunk",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-01-trunk.png",
+                },
+                {
+                    alias: "img-02-polaroid",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-02-polaroid.png",
+                },
+                {
+                    alias: "img-03-polaroid-closeup",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-03-polaroid-closeup.png",
+                },
+                {
+                    alias: "img-08-diner",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-08-diner.png",
+                },
+                {
+                    alias: "img-11-diner-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-11-diner-photo.png",
+                },
+                {
+                    alias: "img-14-motel-n1",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-14-motel-n1.png",
+                },
+            ],
+        },
+
+        // polaroids
+        {
+            name: "polaroids",
+            assets: [
+                {
+                    alias: "p-11-diner",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/p-11-diner.png",
+                },
+            ],
+        },
+
         // characters
         {
             name: "fm01",

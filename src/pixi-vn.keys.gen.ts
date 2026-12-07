@@ -11,8 +11,16 @@ declare module "@drincs/pixi-vn/characters" {
 }
 declare module "@drincs/pixi-vn/narration" {
     interface PixivnLabelIds {
-        "animation_01": never;
         "second_part": never;
+        "animation_01": never;
+        "motel-n1": never;
+        "diner-photo": never;
+        "diner": never;
+        "road-n1": never;
+        "map-01": never;
+        "polaroid-closeup": never;
+        "polaroid": never;
+        "trunk": never;
         "start": never;
     }
 }
@@ -22,41 +30,28 @@ declare module "@drincs/pixi-vn/canvas" {
         "audio": never;
         "start": never;
         "second_part": never;
+        "backgrounds": never;
+        "polaroids": never;
         "fm01": never;
         "fm02": never;
         "m01": never;
     }
     interface PixivnAssetAliasIds {
-        "images_img-00-start": never;
-        "img-00-start": never;
-        "images_img-01-trunk": never;
-        "img-01-trunk": never;
-        "images_img-02-polaroid": never;
-        "img-02-polaroid": never;
-        "images_img-03-polaroid-closeup": never;
-        "img-03-polaroid-closeup": never;
-        "images_img-08-diner": never;
-        "img-08-diner": never;
-        "images_img-11-diner-photo": never;
-        "img-11-diner-photo": never;
-        "images_img-14-motel-n1": never;
-        "img-14-motel-n1": never;
         "images_main-menu": never;
         "main-menu": never;
-        "images_map": never;
-        "map": never;
-        "images_p-11-diner": never;
-        "p-11-diner": never;
-        "images_polaroid": never;
-        "polaroid": never;
-        "images_road": never;
-        "road": never;
-        "images_title": never;
-        "title": never;
         "bgm_cheerful": never;
         "sfx_whoosh": never;
-        "bg01-hallway": never;
+        "img-00-start": never;
         "bg02-dorm": never;
+        "road": never;
+        "map": never;
+        "img-01-trunk": never;
+        "img-02-polaroid": never;
+        "img-03-polaroid-closeup": never;
+        "img-08-diner": never;
+        "img-11-diner-photo": never;
+        "img-14-motel-n1": never;
+        "p-11-diner": never;
         "fm01-body": never;
         "fm01-eyes-grin": never;
         "fm01-eyes-smile": never;
@@ -111,9 +106,9 @@ declare module "@drincs/pixi-vn/canvas" {
 }
 export const characterIds = ["mc","james","steph","sly"] as const;
 export const characterIdsEnum = {"mc":"mc","james":"james","steph":"steph","sly":"sly"} as const;
-export const labelIds = ["animation_01","second_part","start"] as const;
-export const labelIdsEnum = {"animation_01":"animation_01","second_part":"second_part","start":"start"} as const;
-export const bundleIds = ["images","audio","start","second_part","fm01","fm02","m01"] as const;
-export const bundleIdsEnum = {"images":"images","audio":"audio","start":"start","second_part":"second_part","fm01":"fm01","fm02":"fm02","m01":"m01"} as const;
-export const assetAliasIds = ["images_img-00-start","img-00-start","images_img-01-trunk","img-01-trunk","images_img-02-polaroid","img-02-polaroid","images_img-03-polaroid-closeup","img-03-polaroid-closeup","images_img-08-diner","img-08-diner","images_img-11-diner-photo","img-11-diner-photo","images_img-14-motel-n1","img-14-motel-n1","images_main-menu","main-menu","images_map","map","images_p-11-diner","p-11-diner","images_polaroid","polaroid","images_road","road","images_title","title","bgm_cheerful","sfx_whoosh","bg01-hallway","bg02-dorm","fm01-body","fm01-eyes-grin","fm01-eyes-smile","fm01-eyes-soft","fm01-eyes-upset","fm01-eyes-wow","fm01-mouth-grin00","fm01-mouth-serious00","fm01-mouth-serious01","fm01-mouth-smile00","fm01-mouth-smile01","fm01-mouth-soft00","fm01-mouth-soft01","fm01-mouth-upset00","fm01-mouth-upset01","fm01-mouth-wow01","fm02-body","fm02-eyes-bawl","fm02-eyes-joy","fm02-eyes-nervous","fm02-eyes-smile","fm02-eyes-upset","fm02-eyes-wow","fm02-mouth-cry01","fm02-mouth-nervous00","fm02-mouth-nervous01","fm02-mouth-smile00","fm02-mouth-smile01","fm02-mouth-upset00","fm02-mouth-upset01","fm02-mouth-wow01","m01-body","m01-eyes-annoy","m01-eyes-concern","m01-eyes-cry","m01-eyes-grin","m01-eyes-smile","m01-eyes-wow","m01-mouth-annoy00","m01-mouth-annoy01","m01-mouth-concern00","m01-mouth-concern01","m01-mouth-cry00","m01-mouth-cry01","m01-mouth-grin00","m01-mouth-neutral00","m01-mouth-neutral01","m01-mouth-smile00","m01-mouth-smile01","m01-mouth-wow01"] as const;
-export const assetAliasIdsEnum = {"images_img-00-start":"images_img-00-start","img-00-start":"img-00-start","images_img-01-trunk":"images_img-01-trunk","img-01-trunk":"img-01-trunk","images_img-02-polaroid":"images_img-02-polaroid","img-02-polaroid":"img-02-polaroid","images_img-03-polaroid-closeup":"images_img-03-polaroid-closeup","img-03-polaroid-closeup":"img-03-polaroid-closeup","images_img-08-diner":"images_img-08-diner","img-08-diner":"img-08-diner","images_img-11-diner-photo":"images_img-11-diner-photo","img-11-diner-photo":"img-11-diner-photo","images_img-14-motel-n1":"images_img-14-motel-n1","img-14-motel-n1":"img-14-motel-n1","images_main-menu":"images_main-menu","main-menu":"main-menu","images_map":"images_map","map":"map","images_p-11-diner":"images_p-11-diner","p-11-diner":"p-11-diner","images_polaroid":"images_polaroid","polaroid":"polaroid","images_road":"images_road","road":"road","images_title":"images_title","title":"title","bgm_cheerful":"bgm_cheerful","sfx_whoosh":"sfx_whoosh","bg01-hallway":"bg01-hallway","bg02-dorm":"bg02-dorm","fm01-body":"fm01-body","fm01-eyes-grin":"fm01-eyes-grin","fm01-eyes-smile":"fm01-eyes-smile","fm01-eyes-soft":"fm01-eyes-soft","fm01-eyes-upset":"fm01-eyes-upset","fm01-eyes-wow":"fm01-eyes-wow","fm01-mouth-grin00":"fm01-mouth-grin00","fm01-mouth-serious00":"fm01-mouth-serious00","fm01-mouth-serious01":"fm01-mouth-serious01","fm01-mouth-smile00":"fm01-mouth-smile00","fm01-mouth-smile01":"fm01-mouth-smile01","fm01-mouth-soft00":"fm01-mouth-soft00","fm01-mouth-soft01":"fm01-mouth-soft01","fm01-mouth-upset00":"fm01-mouth-upset00","fm01-mouth-upset01":"fm01-mouth-upset01","fm01-mouth-wow01":"fm01-mouth-wow01","fm02-body":"fm02-body","fm02-eyes-bawl":"fm02-eyes-bawl","fm02-eyes-joy":"fm02-eyes-joy","fm02-eyes-nervous":"fm02-eyes-nervous","fm02-eyes-smile":"fm02-eyes-smile","fm02-eyes-upset":"fm02-eyes-upset","fm02-eyes-wow":"fm02-eyes-wow","fm02-mouth-cry01":"fm02-mouth-cry01","fm02-mouth-nervous00":"fm02-mouth-nervous00","fm02-mouth-nervous01":"fm02-mouth-nervous01","fm02-mouth-smile00":"fm02-mouth-smile00","fm02-mouth-smile01":"fm02-mouth-smile01","fm02-mouth-upset00":"fm02-mouth-upset00","fm02-mouth-upset01":"fm02-mouth-upset01","fm02-mouth-wow01":"fm02-mouth-wow01","m01-body":"m01-body","m01-eyes-annoy":"m01-eyes-annoy","m01-eyes-concern":"m01-eyes-concern","m01-eyes-cry":"m01-eyes-cry","m01-eyes-grin":"m01-eyes-grin","m01-eyes-smile":"m01-eyes-smile","m01-eyes-wow":"m01-eyes-wow","m01-mouth-annoy00":"m01-mouth-annoy00","m01-mouth-annoy01":"m01-mouth-annoy01","m01-mouth-concern00":"m01-mouth-concern00","m01-mouth-concern01":"m01-mouth-concern01","m01-mouth-cry00":"m01-mouth-cry00","m01-mouth-cry01":"m01-mouth-cry01","m01-mouth-grin00":"m01-mouth-grin00","m01-mouth-neutral00":"m01-mouth-neutral00","m01-mouth-neutral01":"m01-mouth-neutral01","m01-mouth-smile00":"m01-mouth-smile00","m01-mouth-smile01":"m01-mouth-smile01","m01-mouth-wow01":"m01-mouth-wow01"} as const;
+export const labelIds = ["second_part","animation_01","motel-n1","diner-photo","diner","road-n1","map-01","polaroid-closeup","polaroid","trunk","start"] as const;
+export const labelIdsEnum = {"second_part":"second_part","animation_01":"animation_01","motel-n1":"motel-n1","diner-photo":"diner-photo","diner":"diner","road-n1":"road-n1","map-01":"map-01","polaroid-closeup":"polaroid-closeup","polaroid":"polaroid","trunk":"trunk","start":"start"} as const;
+export const bundleIds = ["images","audio","start","second_part","backgrounds","polaroids","fm01","fm02","m01"] as const;
+export const bundleIdsEnum = {"images":"images","audio":"audio","start":"start","second_part":"second_part","backgrounds":"backgrounds","polaroids":"polaroids","fm01":"fm01","fm02":"fm02","m01":"m01"} as const;
+export const assetAliasIds = ["images_main-menu","main-menu","bgm_cheerful","sfx_whoosh","img-00-start","bg02-dorm","road","map","img-01-trunk","img-02-polaroid","img-03-polaroid-closeup","img-08-diner","img-11-diner-photo","img-14-motel-n1","p-11-diner","fm01-body","fm01-eyes-grin","fm01-eyes-smile","fm01-eyes-soft","fm01-eyes-upset","fm01-eyes-wow","fm01-mouth-grin00","fm01-mouth-serious00","fm01-mouth-serious01","fm01-mouth-smile00","fm01-mouth-smile01","fm01-mouth-soft00","fm01-mouth-soft01","fm01-mouth-upset00","fm01-mouth-upset01","fm01-mouth-wow01","fm02-body","fm02-eyes-bawl","fm02-eyes-joy","fm02-eyes-nervous","fm02-eyes-smile","fm02-eyes-upset","fm02-eyes-wow","fm02-mouth-cry01","fm02-mouth-nervous00","fm02-mouth-nervous01","fm02-mouth-smile00","fm02-mouth-smile01","fm02-mouth-upset00","fm02-mouth-upset01","fm02-mouth-wow01","m01-body","m01-eyes-annoy","m01-eyes-concern","m01-eyes-cry","m01-eyes-grin","m01-eyes-smile","m01-eyes-wow","m01-mouth-annoy00","m01-mouth-annoy01","m01-mouth-concern00","m01-mouth-concern01","m01-mouth-cry00","m01-mouth-cry01","m01-mouth-grin00","m01-mouth-neutral00","m01-mouth-neutral01","m01-mouth-smile00","m01-mouth-smile01","m01-mouth-wow01"] as const;
+export const assetAliasIdsEnum = {"images_main-menu":"images_main-menu","main-menu":"main-menu","bgm_cheerful":"bgm_cheerful","sfx_whoosh":"sfx_whoosh","img-00-start":"img-00-start","bg02-dorm":"bg02-dorm","road":"road","map":"map","img-01-trunk":"img-01-trunk","img-02-polaroid":"img-02-polaroid","img-03-polaroid-closeup":"img-03-polaroid-closeup","img-08-diner":"img-08-diner","img-11-diner-photo":"img-11-diner-photo","img-14-motel-n1":"img-14-motel-n1","p-11-diner":"p-11-diner","fm01-body":"fm01-body","fm01-eyes-grin":"fm01-eyes-grin","fm01-eyes-smile":"fm01-eyes-smile","fm01-eyes-soft":"fm01-eyes-soft","fm01-eyes-upset":"fm01-eyes-upset","fm01-eyes-wow":"fm01-eyes-wow","fm01-mouth-grin00":"fm01-mouth-grin00","fm01-mouth-serious00":"fm01-mouth-serious00","fm01-mouth-serious01":"fm01-mouth-serious01","fm01-mouth-smile00":"fm01-mouth-smile00","fm01-mouth-smile01":"fm01-mouth-smile01","fm01-mouth-soft00":"fm01-mouth-soft00","fm01-mouth-soft01":"fm01-mouth-soft01","fm01-mouth-upset00":"fm01-mouth-upset00","fm01-mouth-upset01":"fm01-mouth-upset01","fm01-mouth-wow01":"fm01-mouth-wow01","fm02-body":"fm02-body","fm02-eyes-bawl":"fm02-eyes-bawl","fm02-eyes-joy":"fm02-eyes-joy","fm02-eyes-nervous":"fm02-eyes-nervous","fm02-eyes-smile":"fm02-eyes-smile","fm02-eyes-upset":"fm02-eyes-upset","fm02-eyes-wow":"fm02-eyes-wow","fm02-mouth-cry01":"fm02-mouth-cry01","fm02-mouth-nervous00":"fm02-mouth-nervous00","fm02-mouth-nervous01":"fm02-mouth-nervous01","fm02-mouth-smile00":"fm02-mouth-smile00","fm02-mouth-smile01":"fm02-mouth-smile01","fm02-mouth-upset00":"fm02-mouth-upset00","fm02-mouth-upset01":"fm02-mouth-upset01","fm02-mouth-wow01":"fm02-mouth-wow01","m01-body":"m01-body","m01-eyes-annoy":"m01-eyes-annoy","m01-eyes-concern":"m01-eyes-concern","m01-eyes-cry":"m01-eyes-cry","m01-eyes-grin":"m01-eyes-grin","m01-eyes-smile":"m01-eyes-smile","m01-eyes-wow":"m01-eyes-wow","m01-mouth-annoy00":"m01-mouth-annoy00","m01-mouth-annoy01":"m01-mouth-annoy01","m01-mouth-concern00":"m01-mouth-concern00","m01-mouth-concern01":"m01-mouth-concern01","m01-mouth-cry00":"m01-mouth-cry00","m01-mouth-cry01":"m01-mouth-cry01","m01-mouth-grin00":"m01-mouth-grin00","m01-mouth-neutral00":"m01-mouth-neutral00","m01-mouth-neutral01":"m01-mouth-neutral01","m01-mouth-smile00":"m01-mouth-smile00","m01-mouth-smile01":"m01-mouth-smile01","m01-mouth-wow01":"m01-mouth-wow01"} as const;
