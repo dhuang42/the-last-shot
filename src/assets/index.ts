@@ -24,6 +24,7 @@ export const manifest: AssetsManifest = {
                 },
             ],
         },
+
         // labels
         {
             name: startLabel.id,

@@ -1,7 +1,7 @@
 import { ChoiceMenu } from "@/components/menus/choice-menus";
+import { QuickTools } from "@/components/quick-tools";
 import { NarrationCards } from "@/components/screens/narration/narration-cards";
 import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from "@/components/ui/resizable";
-import { QuickTools } from "@/components/quick-tools";
 import { useQueryDialogue } from "@/lib/query/narration-query";
 
 export function NarrationScreen() {
@@ -21,7 +21,8 @@ export function NarrationScreen() {
                         </div>
                     )}
                     {hasText && (
-                        <ResizablePanel defaultSize={"40%"}>
+                        // resize text box height
+                        <ResizablePanel defaultSize={"15%"}>
                             <NarrationCards />
                         </ResizablePanel>
                     )}
