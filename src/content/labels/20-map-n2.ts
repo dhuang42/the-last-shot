@@ -1,5 +1,6 @@
 import {
     narration,
+    newChoiceOption,
     newCloseChoiceOption,
     newLabel,
     showImage,
@@ -7,6 +8,7 @@ import {
     Text,
     TextStyle,
 } from "@drincs/pixi-vn";
+import scene20RoadN2 from "./23-road-n2";
 
 const scene20MapN2 = newLabel("map-n2", [
     async ({ t }) => {
@@ -48,7 +50,7 @@ const scene20MapN2 = newLabel("map-n2", [
         narration.choices = [
             // newCloseChoiceOption as placeholder
             // use newChoiceOption once you've built the label for the path
-            newCloseChoiceOption("[UNAVAILABLE] Take the route to the north"),
+            newChoiceOption("Take the route to the north", scene20RoadN2, {}, { type: "jump" }),
             newCloseChoiceOption("[UNAVAILABLE] Take the route to the south"),
         ];
     },

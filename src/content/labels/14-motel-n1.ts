@@ -48,12 +48,7 @@ const scene14MotelN1 = newLabel("motel-n1", [
     async () => {
         narration.dialogue = `...`;
         narration.choices = [
-            newChoiceOption(
-                "Take a photo (3 shots left)",
-                scene17MotelN1Photo,
-                {},
-                { type: "jump" },
-            ),
+            newChoiceOption("Take a photo", scene17MotelN1Photo, {}, { type: "jump" }),
             newChoiceOption("Go to sleep", scene20MapN2, {}, { type: "jump" }),
         ];
     },
