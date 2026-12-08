@@ -22,7 +22,7 @@ export function NarrationScreen() {
                     )}
                     {hasText && (
                         // resize text box height
-                        <ResizablePanel defaultSize={"15%"}>
+                        <ResizablePanel defaultSize={"20%"}>
                             <NarrationCards />
                         </ResizablePanel>
                     )}
