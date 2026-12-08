@@ -1,4 +1,12 @@
-import { narration, newChoiceOption, newLabel, showImage, showWithFade, Text, TextStyle } from "@drincs/pixi-vn";
+import {
+    narration,
+    newChoiceOption,
+    newLabel,
+    showImage,
+    showWithFade,
+    Text,
+    TextStyle,
+} from "@drincs/pixi-vn";
 import scene11DinerPhoto from "./11-diner-photo";
 import scene14MotelN1 from "./14-motel-n1";
 
@@ -42,7 +50,7 @@ const scene08Diner = newLabel("diner", [
     },
 
     async () => {
-        narration.dialogue = `On the other hand, you love to eat at restaurants of kinds. Maybe, to you, that was some small form of rebellion.`;
+        narration.dialogue = `On the other hand, you love to eat at restaurants of all kinds. Maybe, to you, that was some small form of rebellion.`;
     },
 
     async () => {

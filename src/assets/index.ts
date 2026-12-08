@@ -94,7 +94,7 @@ export const manifest: AssetsManifest = {
             assets: [
                 {
                     alias: "p-11-diner",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/p-11-diner.png",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-11-diner.png",
                 },
             ],
         },

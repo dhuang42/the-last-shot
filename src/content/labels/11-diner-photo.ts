@@ -18,6 +18,10 @@ const scene11DinerPhoto = newLabel("diner-photo", [
     },
 
     async () => {
+        narration.dialogue = `...`;
+    },
+
+    async () => {
         moveOut("diner-polaroid", { direction: "right", duration: 0.5, delay: 0.05 });
         narration.dialogue = `Time to go.`;
     },
