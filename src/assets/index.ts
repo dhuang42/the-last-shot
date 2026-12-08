@@ -173,8 +173,40 @@ export const manifest: AssetsManifest = {
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-11-diner.png",
                 },
                 {
+                    alias: "pol-12-mcdonalds",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-12-mcdonalds.png",
+                },
+                {
                     alias: "pol-17-motel-n1",
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-17-motel-n1.png",
+                },
+                {
+                    alias: "pol-18-motel-c1",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-18-motel-c1.png",
+                },
+                {
+                    alias: "pol-29-suburb",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-29-suburb.png",
+                },
+                {
+                    alias: "pol-35-motel-n2",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-35-motel-n2.png",
+                },
+                {
+                    alias: "pol-48-theater",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-48-theater.png",
+                },
+                {
+                    alias: "pol-54-motel-c3",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-54-motel-c3.png",
+                },
+                {
+                    alias: "pol-58-dyingmall",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-58-dyingmall.png",
+                },
+                {
+                    alias: "pol-59-abandoneddiner",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-59-abandoneddiner.png",
                 },
             ],
         },
