@@ -28,7 +28,7 @@ const scene20MapN2 = newLabel("map-n2", [
             fontWeight: "lighter",
         });
         const text = new Text({
-            text: t(`(In the morning...)`),
+            text: t(`In the morning...`),
             style: skewStyle,
         });
         await showWithFade("bg", text);
@@ -42,7 +42,7 @@ const scene20MapN2 = newLabel("map-n2", [
     },
 
     async () => {
-        narration.dialogue = `There are two paths you can take. Either one will get you there in two days.`;
+        narration.dialogue = `There are two paths you can go down. Either one will get you there in two days.`;
     },
 
     async () => {

@@ -1,5 +1,5 @@
 import { narration, newLabel, showImage } from "@drincs/pixi-vn";
-import scene03PolaroidCloseup from "./03-polaroid-closeup";
+import scene03Counter from "./03-counter";
 
 const scene02Polaroid = newLabel("polaroid", [
     async () => {
@@ -20,6 +20,6 @@ const scene02Polaroid = newLabel("polaroid", [
         narration.dialogue = `You don't really know why you felt the need to bring the camera along but, in this moment, you're drawn to it.`;
     },
 
-    async (props) => await narration.jump(scene03PolaroidCloseup, props),
+    async (props) => await narration.jump(scene03Counter, props),
 ]);
 export default scene02Polaroid;

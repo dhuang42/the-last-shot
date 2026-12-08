@@ -28,7 +28,7 @@ const scene08Diner = newLabel("diner", [
             fontWeight: "lighter",
         });
         const text = new Text({
-            text: t(`(Down the road...)`),
+            text: t(`Down the road...`),
             style: skewStyle,
         });
         await showWithFade("bg", text);

@@ -1,9 +1,9 @@
 import { narration, newLabel, showImage } from "@drincs/pixi-vn";
 import scene04Map01 from "./04-map-01";
 
-const scene03PolaroidCloseup = newLabel("polaroid-closeup", [
+const scene03Counter = newLabel("counter", [
     async () => {
-        await showImage("bg", "img-03-polaroid-closeup");
+        await showImage("bg", "img-03-counter");
 
         narration.dialogue = `You turn it on and check the film counter.`;
     },
@@ -14,4 +14,4 @@ const scene03PolaroidCloseup = newLabel("polaroid-closeup", [
 
     async (props) => await narration.jump(scene04Map01, props),
 ]);
-export default scene03PolaroidCloseup;
+export default scene03Counter;

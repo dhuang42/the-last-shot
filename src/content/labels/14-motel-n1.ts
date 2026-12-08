@@ -28,7 +28,7 @@ const scene14MotelN1 = newLabel("motel-n1", [
             fontWeight: "lighter",
         });
         const text = new Text({
-            text: t(`(Later at night...)`),
+            text: t(`Later at night...`),
             style: skewStyle,
         });
         await showWithFade("bg", text);
@@ -42,7 +42,15 @@ const scene14MotelN1 = newLabel("motel-n1", [
     },
 
     async () => {
-        narration.dialogue = `It's nothing fancy, but it'll do - at least for one night.`;
+        narration.dialogue = `"Americana..."`;
+    },
+
+    async () => {
+        narration.dialogue = `Like many Americans, your parents were immigrants who came to this country in search of a better life.`;
+    },
+
+    async () => {
+        narration.dialogue = `Though you doubt the "Americana Motel" was quite what they had in mind.`;
     },
 
     async () => {

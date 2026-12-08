@@ -70,8 +70,12 @@ export const manifest: AssetsManifest = {
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-02-polaroid.png",
                 },
                 {
-                    alias: "img-03-polaroid-closeup",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-03-polaroid-closeup.png",
+                    alias: "img-03-counter",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-03-counter.png",
+                },
+                {
+                    alias: "img-09-mcdonalds",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-09-mcdonalds.png",
                 },
                 {
                     alias: "img-08-diner",
@@ -82,12 +86,80 @@ export const manifest: AssetsManifest = {
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-11-diner-photo.png",
                 },
                 {
+                    alias: "img-12-mcdonalds-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-12-mcdonalds-photo.png",
+                },
+                {
                     alias: "img-14-motel-n1",
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-14-motel-n1.png",
                 },
                 {
+                    alias: "img-15-motel-c1",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-15-motel-c1.png",
+                },
+                {
                     alias: "img-17-motel-n1-photo",
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-17-motel-n1-photo.png",
+                },
+                {
+                    alias: "img-18-motel-c1-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-18-motel-c1-photo.png",
+                },
+                {
+                    alias: "img-26-suburb",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-26-suburb.png",
+                },
+                {
+                    alias: "img-29-suburb-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-29-suburb-photo.png",
+                },
+                {
+                    alias: "img-32-motel-n2",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-32-motel-n2.png",
+                },
+                {
+                    alias: "img-35-motel-n2-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-35-motel-n2-photo.png",
+                },
+                {
+                    alias: "img-45-theater",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-45-theater.png",
+                },
+                {
+                    alias: "img-48-theater-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-48-theater-photo.png",
+                },
+                {
+                    alias: "img-51-motel-c3",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-51-motel-c3.png",
+                },
+                {
+                    alias: "img-54-motel-c3-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-54-motel-c3-photo.png",
+                },
+                {
+                    alias: "img-56-dyingmall",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-56-dyingmall.png",
+                },
+                {
+                    alias: "img-57-abandoneddiner",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-57-abandoneddiner.png",
+                },
+                {
+                    alias: "img-58-dyingmall-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-58-dyingmall-photo.png",
+                },
+                {
+                    alias: "img-59-abandoneddiner-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-59-abandoneddiner-photo.png",
+                },
+                {
+                    alias: "img-60-goodend",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-60-goodend.png",
+                },
+                {
+                    alias: "img-61-badend",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-61-badend.png",
                 },
             ],
         },
