@@ -85,6 +85,10 @@ export const manifest: AssetsManifest = {
                     alias: "img-14-motel-n1",
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-14-motel-n1.png",
                 },
+                {
+                    alias: "img-17-motel-n1-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-17-motel-n1-photo.png",
+                },
             ],
         },
 
@@ -93,8 +97,12 @@ export const manifest: AssetsManifest = {
             name: "polaroids",
             assets: [
                 {
-                    alias: "p-11-diner",
+                    alias: "pol-11-diner",
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-11-diner.png",
+                },
+                {
+                    alias: "pol-17-motel-n1",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-17-motel-n1.png",
                 },
             ],
         },

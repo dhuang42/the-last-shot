@@ -8,7 +8,7 @@ const scene11DinerPhoto = newLabel("diner-photo", [
         await moveIn(
             "diner-polaroid",
             {
-                value: "p-11-diner",
+                value: "pol-11-diner",
                 options: { xAlign: 0.5, yAlign: 0.25 },
             },
             { direction: "down", ease: "circInOut", type: "spring" },

@@ -1,4 +1,14 @@
-import { narration, newLabel, showImage, showWithFade, Text, TextStyle } from "@drincs/pixi-vn";
+import {
+    narration,
+    newChoiceOption,
+    newLabel,
+    showImage,
+    showWithFade,
+    Text,
+    TextStyle,
+} from "@drincs/pixi-vn";
+import scene17MotelN1Photo from "./17-motel-n1-photo";
+import scene20MapN2 from "./20-map-n2";
 
 const scene14MotelN1 = newLabel("motel-n1", [
     async ({ t }) => {
@@ -33,6 +43,19 @@ const scene14MotelN1 = newLabel("motel-n1", [
 
     async () => {
         narration.dialogue = `It's nothing fancy, but it'll do - at least for one night.`;
+    },
+
+    async () => {
+        narration.dialogue = `...`;
+        narration.choices = [
+            newChoiceOption(
+                "Take a photo (3 shots left)",
+                scene17MotelN1Photo,
+                {},
+                { type: "jump" },
+            ),
+            newChoiceOption("Go to sleep", scene20MapN2, {}, { type: "jump" }),
+        ];
     },
 ]);
 export default scene14MotelN1;
