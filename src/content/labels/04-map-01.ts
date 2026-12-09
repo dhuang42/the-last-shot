@@ -6,6 +6,7 @@ import {
     showImage,
 } from "@drincs/pixi-vn";
 import scene05RoadN1 from "./05-road-n1";
+import scene06RoadC1 from "./06-road-c1";
 
 const scene04Map01 = newLabel("map-01", [
     async () => {
@@ -24,7 +25,7 @@ const scene04Map01 = newLabel("map-01", [
             // newCloseChoiceOption as placeholder
             // use newChoiceOption once you've built the label for the path
             newChoiceOption("Take the route to the north", scene05RoadN1, {}, { type: "jump" }),
-            newCloseChoiceOption("[UNAVAILABLE] Take the route in the middle"),
+            newChoiceOption("Take the route in the middle", scene06RoadC1, {}, { type: "jump" }),
             newCloseChoiceOption("[UNAVAILABLE]Take the route to the south"),
         ];
     },
