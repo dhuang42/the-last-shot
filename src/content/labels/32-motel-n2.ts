@@ -54,7 +54,7 @@ const scene32MotelN2 = newLabel("motel-n2", [
     },
 
     async () => {
-        narration.dialogue = `You figure that's actually quite thoughtful of them to recognize a guest's birthday.`;
+        narration.dialogue = `You figure that it's actually quite thoughtful of them to recognize a guest's birthday.`;
     },
 
     async () => {
