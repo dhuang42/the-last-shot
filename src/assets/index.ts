@@ -54,6 +54,10 @@ export const manifest: AssetsManifest = {
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/road.png",
                 },
                 {
+                    alias: "road-dusk",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/road-dusk.png",
+                },
+                {
                     alias: "map",
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/map.png",
                 },
@@ -138,28 +142,28 @@ export const manifest: AssetsManifest = {
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-54-motel-c3-photo.png",
                 },
                 {
-                    alias: "img-56-dyingmall",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-56-dyingmall.png",
+                    alias: "img-57-dyingmall",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-57-dyingmall.png",
                 },
                 {
-                    alias: "img-57-abandoneddiner",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-57-abandoneddiner.png",
+                    alias: "img-58-abandoneddiner",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-58-abandoneddiner.png",
                 },
                 {
-                    alias: "img-58-dyingmall-photo",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-58-dyingmall-photo.png",
+                    alias: "img-59-dyingmall-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-59-dyingmall-photo.png",
                 },
                 {
-                    alias: "img-59-abandoneddiner-photo",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-59-abandoneddiner-photo.png",
+                    alias: "img-60-abandoneddiner-photo",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-60-abandoneddiner-photo.png",
                 },
                 {
-                    alias: "img-60-goodend",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-60-goodend.png",
+                    alias: "img-63-goodend",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-63-goodend.png",
                 },
                 {
-                    alias: "img-61-badend",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-61-badend.png",
+                    alias: "img-64-badend",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/img-64-badend.png",
                 },
             ],
         },
@@ -201,12 +205,12 @@ export const manifest: AssetsManifest = {
                     src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-54-motel-c3.png",
                 },
                 {
-                    alias: "pol-58-dyingmall",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-58-dyingmall.png",
+                    alias: "pol-59-dyingmall",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-59-dyingmall.png",
                 },
                 {
-                    alias: "pol-59-abandoneddiner",
-                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-59-abandoneddiner.png",
+                    alias: "pol-60-abandoneddiner",
+                    src: "https://raw.githubusercontent.com/dhuang42/the-last-shot/refs/heads/main/.github/images/pol-60-abandoneddiner.png",
                 },
             ],
         },
