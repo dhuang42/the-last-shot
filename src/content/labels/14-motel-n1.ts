@@ -38,7 +38,7 @@ const scene14MotelN1 = newLabel("motel-n1", [
     async () => {
         await showImage("bg", "img-14-motel-n1");
 
-        narration.dialogue = `You pull into a dingy roadside motel called the "Americana Motel".`;
+        narration.dialogue = `You pull into a dingy roadside motel called the "Americana Motel."`;
     },
 
     async () => {

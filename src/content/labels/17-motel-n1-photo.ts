@@ -14,7 +14,7 @@ const scene17MotelN1Photo = newLabel("motel-n1-photo", [
             { direction: "down", ease: "circInOut", type: "spring" },
         );
 
-        narration.dialogue = `Before going to sleep, you decide to snap a photo of the sign.`;
+        narration.dialogue = `Before going to bed, you decide to snap a photo of the sign.`;
     },
 
     async () => {
@@ -23,7 +23,7 @@ const scene17MotelN1Photo = newLabel("motel-n1-photo", [
 
     async () => {
         moveOut("motel-n1-polaroid", { direction: "right", duration: 0.5, delay: 0.05 });
-        narration.dialogue = `Time for bed.`;
+        narration.dialogue = `Time to go to sleep.`;
     },
 
     async (props) => await narration.jump(scene20MapN2, props),
