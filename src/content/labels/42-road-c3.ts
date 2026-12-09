@@ -1,5 +1,5 @@
 import { narration, newLabel, showImage } from "@drincs/pixi-vn";
-// import scene08Diner from "./08-diner";
+import scene45Theater from "./45-theater";
 
 const scene42RoadC3 = newLabel("road-c3", [
     async () => {
@@ -8,6 +8,6 @@ const scene42RoadC3 = newLabel("road-c3", [
         narration.dialogue = `With one more day left, you choose the middle path and head out.`;
     },
 
-    // async (props) => await narration.jump(scene08Diner, props),
+    async (props) => await narration.jump(scene45Theater, props),
 ]);
 export default scene42RoadC3;

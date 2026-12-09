@@ -23,7 +23,7 @@ const scene17MotelN1Photo = newLabel("motel-n1-photo", [
 
     async () => {
         moveOut("motel-n1-polaroid", { direction: "right", duration: 0.5, delay: 0.05 });
-        narration.dialogue = `Time to go to sleep.`;
+        narration.dialogue = `Time to sleep.`;
     },
 
     async (props) => await narration.jump(scene20MapN2, props),
