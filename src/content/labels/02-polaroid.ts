@@ -13,7 +13,7 @@ const scene02Polaroid = newLabel("polaroid", [
     },
 
     async () => {
-        narration.dialogue = `Until you took it out, it was just sitting around gathering dust - like all the other things you've accumulated for your immerable hobbies.`;
+        narration.dialogue = `Until you took it out, it was just sitting around gathering dust - like all the other things you've accumulated for your innumerable hobbies.`;
     },
 
     async () => {
