@@ -7,7 +7,7 @@ export const startLabel = newLabel(
         async () => {
             await showImage("bg", "img-00-start");
 
-            narration.dialogue = `You were woken up last night by a sudden phone call. It was your mom.`;
+            narration.dialogue = `You were shaken from your sleep up last night by a sudden phone call. It was your mom.`;
         },
 
         async () => {

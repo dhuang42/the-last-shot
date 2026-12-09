@@ -8,7 +8,7 @@ import {
     TextStyle,
 } from "@drincs/pixi-vn";
 import scene52MotelC3Photo from "./52-motel-c3-photo";
-// import scene38MapN3 from "./38-map-n3";
+import scene56RoadE from "./56-road-e";
 
 const scene51MotelC3 = newLabel("motel-c3", [
     async ({ t }) => {
@@ -57,7 +57,7 @@ const scene51MotelC3 = newLabel("motel-c3", [
         narration.dialogue = `...`;
         narration.choices = [
             newChoiceOption("Take a photo", scene52MotelC3Photo, {}, { type: "jump" }),
-            // newChoiceOption("Go to sleep", scene38MapN3, {}, { type: "jump" }),
+            newChoiceOption("Go to sleep", scene56RoadE, {}, { type: "jump" }),
         ];
     },
 ]);

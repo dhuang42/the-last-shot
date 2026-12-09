@@ -1,5 +1,5 @@
 import { moveIn, moveOut, narration, newLabel, showImage } from "@drincs/pixi-vn";
-// import scene38MapN3 from "./38-map-n3";
+import scene56RoadE from "./56-road-e";
 
 const scene52MotelC3Photo = newLabel("motel-c2-photo", [
     async () => {
@@ -26,6 +26,6 @@ const scene52MotelC3Photo = newLabel("motel-c2-photo", [
         narration.dialogue = `Time to sleep.`;
     },
 
-    // async (props) => await narration.jump(scene38MapN3, props),
+    async (props) => await narration.jump(scene56RoadE, props),
 ]);
 export default scene52MotelC3Photo;
